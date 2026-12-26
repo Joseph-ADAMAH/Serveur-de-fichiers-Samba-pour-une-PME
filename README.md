@@ -1,8 +1,11 @@
 # Serveur-de-fichiers-Samba-pour-une-PME
 
-Projet du cours *Généralités sur les stockages de l'information* (Dr. DJEKI), Université de Lomé, École Polytechnique de Lomé, 2026.
+Projet du cours *Généralités sur les stockages de l'information*
+**Enseignant : **Dr. DJEKI 
+** École :** École Nationale Polytechnique 
+**Année académique : ** 2026-2027
 
-**Binôme :** ADAMAH Kouevi Joseph et *[nom du binôme]*
+**Binôme :** ADAMAH Kouevi Joseph et MAZA Kossivi Renaud
 
 ## Objectif
 
@@ -104,11 +107,11 @@ sudo systemctl restart smbd
 ## Avancement
 
 - [x] Groupes, dossiers, permissions et ACL
-- [ ] 8 utilisateurs (2 par service)
-- [ ] SMB2 minimum et accès invité refusé (à vérifier)
+- [] 8 utilisateurs (2 par service)
+- [x] SMB2 minimum et accès invité refusé
 - [ ] Mots de passe robustes
 - [ ] Journalisation des accès
 - [ ] Pare-feu et protection contre les attaques
 - [ ] Sauvegarde complète et incrémentielle
 - [ ] Test de restauration
-- [ ] Tests d'accès pour chaque service
+- [x] Tests d'accès pour chaque service
