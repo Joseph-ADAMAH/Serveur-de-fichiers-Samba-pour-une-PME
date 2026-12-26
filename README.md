@@ -22,7 +22,7 @@ Centraliser les fichiers d'une PME fictive et contrôler les accès de quatre se
 | Windows | Client |
 | Ubuntu Desktop | Client |
 
-![Schéma réseau](image/Achitecture.jpeg)
+![Schéma réseau](image/Architecture.jpeg)
 
 
 ## Droits d'accès
