@@ -1,9 +1,12 @@
 # Serveur-de-fichiers-Samba-pour-une-PME
 
 Projet du cours *Généralités sur les stockages de l'information*
-**Enseignant : **Dr. DJEKI 
-** École :** École Nationale Polytechnique 
-**Année académique : ** 2026-2027
+
+**Enseignant :** Dr. DJEKI
+ 
+**École :** École Nationale Polytechnique
+ 
+**Année académique :** 2026-2027
 
 **Binôme :** ADAMAH Kouevi Joseph et MAZA Kossivi Renaud
 
