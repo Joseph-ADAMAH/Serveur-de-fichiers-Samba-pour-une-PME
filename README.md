@@ -22,6 +22,9 @@ Centraliser les fichiers d'une PME fictive et contrôler les accès de quatre se
 | Windows | Client |
 | Ubuntu Desktop | Client |
 
+![Schéma réseau](image/Achitecture.jpeg)
+
+
 ## Droits d'accès
 
 Partage `sambashare`, situé dans `/srv/sambashare`.
