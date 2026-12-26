@@ -110,7 +110,7 @@ sudo systemctl restart smbd
 ## Avancement
 
 - [x] Groupes, dossiers, permissions et ACL
-- [] 8 utilisateurs (2 par service)
+- [x] 8 utilisateurs (2 par service)
 - [x] SMB2 minimum et accès invité refusé
 - [ ] Mots de passe robustes
 - [ ] Journalisation des accès
